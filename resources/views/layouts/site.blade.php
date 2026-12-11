@@ -26,6 +26,7 @@
         @yield('content')
     </main>
 
+    <div class="filmstrip" aria-hidden="true" style="margin-top: 64px"></div>
     <footer class="site-footer">
         <div class="container footer-grid">
             <div>

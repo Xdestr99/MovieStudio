@@ -23,7 +23,7 @@ class InitialsAvatarProvider implements AvatarProvider
             ->map(fn (string $part) => Str::upper(Str::substr($part, 0, 1)))
             ->implode('');
 
-        $svg = '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><rect width="64" height="64" fill="#d7263d"/>'
+        $svg = '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><rect width="64" height="64" fill="#27272a"/>'
             .'<text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#fff">'
             .e($initials).'</text></svg>';
 

@@ -20,13 +20,15 @@
             @if ($featured)
                 <a href="{{ route('film.show', $featured['event']) }}" class="featured">
                     <p class="eyebrow muted">Prossimo spettacolo</p>
-                    <x-poster :event="$featured['event']" class="poster-glow" />
+                    <div class="featured-frame"><x-poster :event="$featured['event']" /></div>
                     <p class="featured-title">{{ $featured['event']->title }}</p>
                     <p class="gold">{{ ucfirst($featured['screenings']->first()->starts_at->isoFormat('ddd D MMM, HH:mm')) }}</p>
                 </a>
             @endif
         </div>
     </section>
+
+    <div class="filmstrip" aria-hidden="true"></div>
 
     <section class="container section">
         <div class="section-head">
